@@ -1,5 +1,8 @@
 # NetScope
 
+[![Downloads](https://img.shields.io/github/downloads/MrHakan/netscope/total?style=for-the-badge&logo=github&label=downloads&color=3b82f6)](https://github.com/MrHakan/netscope/releases)
+[![Latest release](https://img.shields.io/github/v/release/MrHakan/netscope?style=for-the-badge&include_prereleases&label=release&color=1f2937)](https://github.com/MrHakan/netscope/releases/latest)
+
 An Android network discovery, subnet analysis and diagnostics application.
 
 NetScope's differentiator is **transparency**. It does not merely display network
