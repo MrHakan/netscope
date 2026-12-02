@@ -5,6 +5,18 @@
 
 An Android network discovery, subnet analysis and diagnostics application.
 
+## Download
+
+Get `netscope-v0.3.0.apk` (~1.7 MB) from the [latest release](https://github.com/MrHakan/netscope/releases/latest).
+
+- **Requirements:** Android 8.0 (API 26) or newer, connected to the Wi-Fi or Ethernet network you want to inspect.
+- **Install:** open the APK on the phone and allow "Install unknown apps" for your browser or file manager when asked.
+- **Verify (optional):** download `netscope-v0.3.0.apk.sha256` next to the APK and run `sha256sum -c netscope-v0.3.0.apk.sha256`.
+- `mapping-v0.3.0.txt.gz` is not needed to run the app; it only deobfuscates crash stack traces from this build.
+
+Wi-Fi scanning needs the location permission (and often location services switched on);
+see [What Android actually allows](#what-android-actually-allows) for what each permission unlocks.
+
 NetScope's differentiator is **transparency**. It does not merely display network
 information — it shows where every value came from, marks what it inferred, and names
 what Android refuses to reveal. A blank is never shown where a guess would do, and a
